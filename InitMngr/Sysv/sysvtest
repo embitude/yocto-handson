@@ -12,7 +12,7 @@ stop)
    echo "Stopping helloworld application"
    start-stop-daemon --stop --name sampleApp --quiet
    ;;
-(*))
+(*)
    echo "Usage: /etc/init.d/helloworld {start|stop}"
    exit 1
    ;;
